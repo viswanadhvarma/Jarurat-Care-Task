@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Amit Sharma",
+    "age": 32,
+    "gender": "Male",
+    "contact": "9876543210",
+    "address": "Delhi, India"
+  },
+  {
+    "id": 2,
+    "name": "Priya Singh",
+    "age": 28,
+    "gender": "Female",
+    "contact": "8765432109",
+    "address": "Mumbai, India"
+  },
+  {
+    "id": 3,
+    "name": "Ravi Kumar",
+    "age": 40,
+    "gender": "Male",
+    "contact": "7654321098",
+    "address": "Bangalore, India"
+  }
+]
